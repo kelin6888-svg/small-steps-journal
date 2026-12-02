@@ -1,4 +1,6 @@
-# 小步手记
+# 小步手记——安顿思绪，专注当下
+
+*Small Steps Journal — Clear Your Mind, Find Your Focus*
 
 一个可在手机和电脑上安装的个人练习与专注工具。手记、担忧、便利贴和草稿保存在当前浏览器，可以用 JSON 备份迁移到另一台设备。
 
